@@ -3,9 +3,9 @@ from app.models.user_model import User
 from app import db
 from typing import Dict, Tuple, Union
 
-# We define the input 'data' as a Dictionary with Strings for both keys and values
-# We define the return type as a Tuple containing a Dictionary and an Integer (status code)
-def create_new_user(data: Dict[str, str]) -> Tuple[Dict[str, str], int]:
+#  defining the input 'data' as a Dictionary with Strings for both keys and values
+#  defining the return type as a Tuple containing a Dictionary and an Integer (status code)
+def create_new_user(data: Dict[str, str]) -> Tuple[Dict[str, str], int]: ##not realy neccesary but pylance was complaining about the types of 'data' and the return value, so I added type hints for clarity
     
     # Extracting data (Pylance now knows these are strings because we hinted 'data')
     first_name = data.get('first_name')
